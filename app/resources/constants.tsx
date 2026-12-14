@@ -305,6 +305,15 @@ export const RESOURCES: Resource[] = [
     category: Category.DeveloperTools,
   },
   {
+    title: 'Chain.Love',
+    description: {
+      en: 'Compare RPC providers and indexers by network',
+      'zh-CN': '按区块链网络对比 RPC 服务商和索引服务。',
+    },
+    url: 'https://www.chain.love/',
+    category: Category.DeveloperTools,
+  },
+  {
     title: 'Blockchain 101 - A Visual Demo',
     description: {
       en: 'YouTube video by Anders Brownworth',
